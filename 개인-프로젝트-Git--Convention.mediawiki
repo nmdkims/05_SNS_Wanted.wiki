@@ -19,6 +19,7 @@ commit message template을 설정하고 따릅니다.
    Add     : 내용추가
    Update  : 기능 보완 (업그레이드)
    Fix     : 버그 수정
+   Hotfix  : 긴급한 내용의 수정
    Refactor: 리팩토링
    Style   : 스타일 (코드 형식, 세미콜론 추가: 비즈니스 로직에 변경 없음)
    Docs    : 문서 (README.md, ignore파일 추가(Add), 수정, 삭제)
